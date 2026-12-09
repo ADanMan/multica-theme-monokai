@@ -1,0 +1,8 @@
+{
+  "apiVersion": 1,
+  "id": "monokai",
+  "name": "Monokai",
+  "author": "Danila Katalshov",
+  "version": "1.0.0",
+  "description": "Classic MIT-licensed Microsoft Monokai: olive charcoal and vivid syntax."
+}
